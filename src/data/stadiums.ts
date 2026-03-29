@@ -23,7 +23,7 @@ export const STADIUMS: Stadium[] = [
     name: "Complexe Sportif Prince Moulay Abdellah",
     city: "Rabat",
     capacity: 52000,
-    image: "https://images.unsplash.com/photo-1522778119026-d647f0596c20?q=80&w=1000&auto=format&fit=crop",
+    image: "/images/stadiums/stade_rabat.png",
     description: "L'antre de l'AS FAR et de l'équipe nationale marocaine. Réputé pour son architecture et ses installations de haut niveau, il a accueilli de nombreuses compétitions internationales.",
     location: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3308.234567280951!2d-6.892313024505149!3d33.95580664219524!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zQ29tcGxleGUgU3BvcnRpZiBQcmluY2UgTW91bGF5IEFiZGVsbGFo!5e0!3m2!1sfr!2sma!4v1714080000000!5m2!1sfr!2sma"
   },
@@ -59,7 +59,7 @@ export const STADIUMS: Stadium[] = [
     name: "Stade El Bachir",
     city: "Mohammedia",
     capacity: 10000,
-    image: "https://images.unsplash.com/photo-1556056504-5c7696c4c28d?q=80&w=1000&auto=format&fit=crop",
+    image: "/images/stadiums/stade_mohammedia.png",
     description: "Base du SC Chabab Mohammedia, ce stade chaleureux et intimiste est réputé pour la ferveur de ses supporters et la beauté de sa pelouse.",
     location: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3320.234567280951!2d-7.392313024505149!3d33.68580664219524!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zU3RhZGUgRWwgQmFjaGly!5e0!3m2!1sfr!2sma!4v1714080000000!5m2!1sfr!2sma"
   },
@@ -68,7 +68,7 @@ export const STADIUMS: Stadium[] = [
     name: "Stade Municipal de Berkane",
     city: "Berkane",
     capacity: 10000,
-    image: "https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?q=80&w=1000&auto=format&fit=crop",
+    image: "/images/stadiums/stade_berkane.png",
     description: "Le domicile de la RS Berkane, club devenu incontournable en Afrique. Un stade qui a connu d'innombrables soirées magiques lors des joutes continentales.",
     location: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3284.234567280951!2d-2.322313024505149!3d34.92580664219524!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zU3RhZGUgTXVuaWNpcGFsIGRlIEJlcmthbmU!5e0!3m2!1sfr!2sma!4v1714080000000!5m2!1sfr!2sma"
   },
@@ -77,7 +77,7 @@ export const STADIUMS: Stadium[] = [
     name: "Stade Ahmed Choukri",
     city: "Zemamra",
     capacity: 5000,
-    image: "https://images.unsplash.com/photo-1551280857-2b9bbe52afa4?q=80&w=1000&auto=format&fit=crop",
+    image: "/images/stadiums/stade_zemamra.png",
     description: "L'enceinte de la Renaissance Club Athletic Zemamra (RCAZ). Un complexe sportif en pleine évolution pour accompagner l'ascension du club dans l'élite.",
     location: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3345.234567280951!2d-8.702313024505149!3d32.62580664219524!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zU3RhZGUgQWhtZWQgQ2hvdWtyaQ!5e0!3m2!1sfr!2sma!4v1714080000000!5m2!1sfr!2sma"
   },
@@ -86,7 +86,7 @@ export const STADIUMS: Stadium[] = [
     name: "Stade El Massira",
     city: "Safi",
     capacity: 15000,
-    image: "https://images.unsplash.com/photo-1596420551061-0d32f419cbae?q=80&w=1000&auto=format&fit=crop",
+    image: "/images/stadiums/stade_safi.png",
     description: "Le stade de l'Olympique de Safi (OCS), réputé pour réunir l'un des publics les plus passionnés et bruyants du Maroc face à l'Océan Atlantique.",
     location: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3368.234567280951!2d-9.232313024505149!3d32.29580664219524!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zU3RhZGUgRWwgTWFzc2lyYQ!5e0!3m2!1sfr!2sma!4v1714080000000!5m2!1sfr!2sma"
   },
@@ -95,7 +95,7 @@ export const STADIUMS: Stadium[] = [
     name: "Stade Municipal de Kénitra",
     city: "Kénitra",
     capacity: 25000,
-    image: "https://images.unsplash.com/photo-1508344928928-7137b29de218?q=80&w=1000&auto=format&fit=crop",
+    image: "/images/stadiums/stade_kenitra.png",
     description: "Entièrement rénové récemment, ce stade historique du KAC Kénitra est prêt à accueillir de nouveau les grandes affiches du football marocain.",
     location: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3301.234567280951!2d-6.582313024505149!3d34.26580664219524!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zU3RhZGUgTXVuaWNpcGFsIGRlIEvDqW5pdHJh!5e0!3m2!1sfr!2sma!4v1714080000000!5m2!1sfr!2sma"
   }

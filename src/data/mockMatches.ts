@@ -113,9 +113,9 @@ export const MOCK_TEAMS = [
 
 export const MOCK_STADIUMS = [
   { id: 1, name: "Stade Mohammed V", city: "Casablanca", capacity: 67000, imageUrl: "/images/stadiums/stade_mohammed_v.png", description: "Surnommé « Stade d'Honneur », le fief des deux géants du football marocain : le Wydad et le Raja." },
-  { id: 2, name: "Complexe Sportif Prince Moulay Abdellah", city: "Rabat", capacity: 52000, imageUrl: "https://images.unsplash.com/photo-1522778119026-d647f0596c20?q=80&w=1000&auto=format&fit=crop", description: "L'antre de l'AS FAR et de l'équipe nationale marocaine." },
+  { id: 2, name: "Complexe Sportif Prince Moulay Abdellah", city: "Rabat", capacity: 52000, imageUrl: "/images/stadiums/stade_rabat.png", description: "L'antre de l'AS FAR et de l'équipe nationale marocaine." },
   { id: 3, name: "Grand Stade Ibn Battuta", city: "Tanger", capacity: 65000, imageUrl: "/images/stadiums/stade_tanger.png", description: "Joyau du Nord, ce stade moderne est l'un des plus beaux du royaume." },
   { id: 4, name: "Grand Stade d'Agadir", city: "Agadir", capacity: 45480, imageUrl: "/images/stadiums/stade_agadir.png", description: "Le Stade Adrar, conçu par Vittorio Gregotti, se fond dans le paysage de Souss-Massa." },
   { id: 5, name: "Stade de Fès", city: "Fès", capacity: 45000, imageUrl: "/images/stadiums/stade_fes.png", description: "Fief du Maghreb AS, monument de la ville spirituelle." },
-  { id: 6, name: "Stade El Bachir", city: "Mohammedia", capacity: 10000, imageUrl: "https://images.unsplash.com/photo-1556056504-5c7696c4c28d?q=80&w=1000&auto=format&fit=crop", description: "Stade intime réputé pour la ferveur de ses supporters." },
+  { id: 6, name: "Stade El Bachir", city: "Mohammedia", capacity: 10000, imageUrl: "/images/stadiums/stade_mohammedia.png", description: "Stade intime réputé pour la ferveur de ses supporters." },
 ];
