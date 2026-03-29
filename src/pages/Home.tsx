@@ -1,8 +1,7 @@
 import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
 import { ChevronDown, Trophy, Calendar, Ticket, MapPin, Users, Zap, Star, Shield } from "lucide-react";
-import { useQuery } from "@tanstack/react-query";
-import api from "@/lib/api";
+import { MOCK_MATCHES, MOCK_STADIUMS, MOCK_TEAMS } from "@/data/mockMatches";
 import MatchCard from "@/components/match/MatchCard";
 import LeagueTable from "@/components/ranking/LeagueTable";
 import TeamFlipCard from "@/components/team/TeamFlipCard";
@@ -28,35 +27,15 @@ const STATS = [
 ];
 
 export default function Home() {
-  const { data: matches } = useQuery({
-    queryKey: ["matches"],
-    queryFn: async () => {
-      const res = await api.get("/matches");
-      return res.data.data;
-    },
-  });
-
-  const { data: teams } = useQuery({
-    queryKey: ["teams"],
-    queryFn: async () => {
-      const res = await api.get("/teams");
-      return res.data.data;
-    },
-  });
-
-  const { data: stadiums } = useQuery({
-    queryKey: ["stadiums"],
-    queryFn: async () => {
-      const res = await api.get("/stadiums");
-      return res.data.data;
-    },
-  });
+  const matches = MOCK_MATCHES;
+  const teams = MOCK_TEAMS;
+  const stadiums = MOCK_STADIUMS;
 
   const upcomingMatches = matches?.slice(0, 4) || [];
   const displayTeams = teams?.slice(0, 8) || [];
   const displayStadiums = stadiums?.slice(0, 6) || [];
 
-  const isLoading = !matches || !teams || !stadiums;
+  const isLoading = false;
 
   if (isLoading) {
     return (

@@ -4,9 +4,9 @@ import { motion, AnimatePresence } from "framer-motion";
 import { MapPin, Calendar, Check, CreditCard, Download, ArrowLeft, ArrowRight, Share2, Home, Wallet, Building, Loader2 } from "lucide-react";
 import { QRCodeSVG } from "qrcode.react";
 import ReactConfetti from "react-confetti";
-import { useQuery, useMutation } from "@tanstack/react-query";
+import { useMutation } from "@tanstack/react-query";
 import { toast } from "sonner";
-import api from "@/lib/api";
+import { MOCK_MATCHES } from "@/data/mockMatches";
 import { useAuth } from "@/contexts/AuthContext";
 import TeamLogo from "@/components/TeamLogo";
 import SeatMap from "@/components/stadium/SeatMap";
@@ -69,26 +69,25 @@ export default function Reservation() {
   const [cvv, setCvv] = useState("");
   const [cardFlipped, setCardFlipped] = useState(false);
 
-  // Fetch Match Details dynamically from DB
-  const { data: matchData, isLoading, error } = useQuery({
-    queryKey: ["match", matchId],
-    queryFn: async () => {
-      const res = await api.get(`/matches/${matchId}`);
-      return res.data.data;
-    },
-    enabled: !!matchId,
-  });
+  const isLoading = false;
+  const matchData = matchId ? MOCK_MATCHES.find(m => m.id === Number(matchId)) : null;
+  const error = !matchData;
 
   const reservationMutation = useMutation({
     mutationFn: async () => {
-      const payload = {
-        matchId: Number(matchId),
-        zone,
-        quantity,
-        paymentMethod
-      };
-      const res = await api.post("/reservations", payload);
-      return res.data.data;
+      return new Promise<any>((resolve) => {
+        setTimeout(() => {
+          resolve({
+            id: "MOCK-RES-" + Math.floor(Math.random() * 100000),
+            tickets: Array.from({ length: quantity }).map((_, i) => ({
+              id: "tk_" + i,
+              ticketCode: "MOCK-" + Math.floor(100000 + Math.random() * 900000),
+              zone,
+              qrData: "mock-qr-data-" + i
+            }))
+          });
+        }, 500);
+      });
     },
     onSuccess: (data) => {
       setProcessing(false);

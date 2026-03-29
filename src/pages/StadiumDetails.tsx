@@ -2,7 +2,7 @@ import { useParams, Link } from "react-router-dom";
 import { motion } from "framer-motion";
 import { MapPin, Users, ArrowLeft, Calendar } from "lucide-react";
 import { getStadiumById } from "@/data/stadiums";
-import { MATCHES } from "@/data/matches";
+import { MOCK_MATCHES } from "@/data/mockMatches";
 import MatchCard from "@/components/match/MatchCard";
 import { staggerContainer, staggerItem } from "@/design-system/animations";
 
@@ -10,7 +10,7 @@ export default function StadiumDetails() {
   const { id } = useParams<{ id: string }>();
   const stadium = getStadiumById(Number(id));
   
-  const stadiumMatches = MATCHES.filter(m => m.stadiumId === Number(id));
+  const stadiumMatches = MOCK_MATCHES.filter(m => m.stadiumId === Number(id));
 
   if (!stadium) {
     return (

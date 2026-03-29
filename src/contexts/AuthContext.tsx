@@ -36,40 +36,49 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
   const isAuthenticated = !!user && !!token;
   const isAdmin = user?.role === 'ADMIN';
 
-  // Verify token on mount
+  // Verify token on mount (mocked)
   useEffect(() => {
     if (token && !user) {
       setIsLoading(true);
-      api.get('/auth/me').then(res => {
-        setUser(res.data.data);
-        localStorage.setItem('botola_user', JSON.stringify(res.data.data));
-      }).catch(() => {
-        setToken(null);
-        setUser(null);
-        localStorage.removeItem('botola_token');
-        localStorage.removeItem('botola_user');
-      }).finally(() => setIsLoading(false));
+      setTimeout(() => {
+        setIsLoading(false);
+      }, 500);
     }
   }, [token, user]);
 
   const login = useCallback(async (email: string, password: string) => {
-    const res = await api.post('/auth/login', { email, password });
-    const { user: u, token: t } = res.data.data;
-    setUser(u);
-    setToken(t);
-    localStorage.setItem('botola_token', t);
-    localStorage.setItem('botola_user', JSON.stringify(u));
-    return u;
+    return new Promise<any>((resolve, reject) => {
+      setTimeout(() => {
+        // Mock authentication success
+        const u = { 
+          id: email === "admin@botola.ma" ? "1" : "2", 
+          email, 
+          firstName: email === "admin@botola.ma" ? "Admin" : "Ayoub", 
+          lastName: "Achmaoui", 
+          role: email === "admin@botola.ma" ? "ADMIN" : "USER" 
+        };
+        const t = "mock-token";
+        setUser(u as any);
+        setToken(t);
+        localStorage.setItem('botola_token', t);
+        localStorage.setItem('botola_user', JSON.stringify(u));
+        resolve(u);
+      }, 800);
+    });
   }, []);
 
   const register = useCallback(async (data: { email: string; password: string; firstName: string; lastName: string; phone?: string }) => {
-    const res = await api.post('/auth/register', data);
-    const { user: u, token: t } = res.data.data;
-    setUser(u);
-    setToken(t);
-    localStorage.setItem('botola_token', t);
-    localStorage.setItem('botola_user', JSON.stringify(u));
-    return u;
+    return new Promise<any>((resolve) => {
+      setTimeout(() => {
+        const u = { id: "3", email: data.email, firstName: data.firstName, lastName: data.lastName, role: "USER" };
+        const t = "mock-token";
+        setUser(u as any);
+        setToken(t);
+        localStorage.setItem('botola_token', t);
+        localStorage.setItem('botola_user', JSON.stringify(u));
+        resolve(u);
+      }, 800);
+    });
   }, []);
 
   const logout = useCallback(() => {
@@ -81,12 +90,15 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
   }, []);
 
   const updateProfile = useCallback(async (data: { firstName?: string; lastName?: string; phone?: string }) => {
-    const res = await api.patch('/auth/profile', data);
-    const updated = res.data.data;
-    setUser(updated);
-    localStorage.setItem('botola_user', JSON.stringify(updated));
-    return updated;
-  }, []);
+    return new Promise<any>((resolve) => {
+      setTimeout(() => {
+        const updated = { ...user, ...data } as any;
+        setUser(updated);
+        localStorage.setItem('botola_user', JSON.stringify(updated));
+        resolve(updated);
+      }, 500);
+    });
+  }, [user]);
 
   return (
     <AuthContext.Provider value={{ user, token, isAuthenticated, isAdmin, isLoading, login, register, logout, updateProfile }}>

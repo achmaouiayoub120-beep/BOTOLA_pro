@@ -128,15 +128,15 @@ export default function UserDashboard() {
     const { data: reservationsResponse, isLoading } = useQuery({
         queryKey: ["myReservations"],
         queryFn: async () => {
-            const res = await api.get("/reservations/mine");
-            return res.data;
+            return new Promise<any>((resolve) => {
+                setTimeout(() => resolve({ data: [] }), 500);
+            });
         },
     });
 
     const cancelMutation = useMutation({
         mutationFn: async (id: string) => {
-            const res = await api.patch(`/reservations/${id}/cancel`);
-            return res.data;
+            return new Promise<any>((resolve) => setTimeout(() => resolve({}), 500));
         },
         onSuccess: () => {
             queryClient.invalidateQueries({ queryKey: ["myReservations"] });

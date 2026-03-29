@@ -1,8 +1,7 @@
 import { useState, useMemo } from "react";
 import { motion } from "framer-motion";
 import { Calendar, Search, Filter, SlidersHorizontal } from "lucide-react";
-import { useQuery } from "@tanstack/react-query";
-import api from "@/lib/api";
+import { MOCK_MATCHES } from "@/data/mockMatches";
 import MatchCard from "@/components/match/MatchCard";
 import { Loader2 } from "lucide-react";
 import { staggerContainer, staggerItem } from "@/design-system/animations";
@@ -14,15 +13,8 @@ export default function Matches() {
   const [maxPrice, setMaxPrice] = useState(500);
   const [showFilters, setShowFilters] = useState(false);
 
-  const { data: matchesData, isLoading } = useQuery({
-    queryKey: ["matches"],
-    queryFn: async () => {
-      const res = await api.get("/matches");
-      return res.data.data;
-    },
-  });
-
-  const matches: any[] = matchesData || [];
+  const isLoading = false;
+  const matches: any[] = MOCK_MATCHES;
 
   const filteredMatches = useMemo(() => {
     return matches.filter((match) => {

@@ -14,7 +14,7 @@ export const STADIUMS: Stadium[] = [
     name: "Stade Mohammed V",
     city: "Casablanca",
     capacity: 67000,
-    image: "https://images.unsplash.com/photo-1577223625816-7546f13df25d?q=80&w=1000&auto=format&fit=crop",
+    image: "/images/stadiums/stade_mohammed_v.png",
     description: "Surnommé « Stade d'Honneur », ce complexe historique au cœur de Casablanca est le fief des deux géants du football marocain : le Wydad et le Raja. Une ambiance électrique garantie à chaque derby.",
     location: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3323.750567280951!2d-7.647313024505149!3d33.58580664219524!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xda7d2de5afba143%3A0xcfd97ab25ee9fc8a!2sStade%20Mohammed%20V!5e0!3m2!1sfr!2sma!4v1714080000000!5m2!1sfr!2sma"
   },
@@ -32,7 +32,7 @@ export const STADIUMS: Stadium[] = [
     name: "Grand Stade de Tanger",
     city: "Tanger",
     capacity: 65000,
-    image: "https://images.unsplash.com/photo-1518605368461-1ee7e1620251?q=80&w=1000&auto=format&fit=crop",
+    image: "/images/stadiums/stade_tanger.png",
     description: "Aussi appelé stade Ibn-Batouta. Ce joyau du Nord du Maroc accueille l'IR Tanger. Son architecture moderne et sa localisation en font l'un des plus beaux stades du royaume.",
     location: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3238.234567280951!2d-5.862313024505149!3d35.73580664219524!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zR3JhbmQgU3RhZGUgZGUgVGFuZ2Vy!5e0!3m2!1sfr!2sma!4v1714080000000!5m2!1sfr!2sma"
   },
@@ -41,7 +41,7 @@ export const STADIUMS: Stadium[] = [
     name: "Grand Stade d'Agadir",
     city: "Agadir",
     capacity: 45480,
-    image: "https://images.unsplash.com/photo-1627945037145-8120537482a0?q=80&w=1000&auto=format&fit=crop",
+    image: "/images/stadiums/stade_agadir.png",
     description: "Le Stade Adrar est l'enceinte du Hassania d'Agadir (HUSA). Conçu par l'architecte Vittorio Gregotti, il se fond remarquablement dans le paysage de la région de Souss-Massa.",
     location: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3448.234567280951!2d-9.532313024505149!3d30.43580664219524!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zR3JhbmQgU3RhZGUgZCdBZ2FkaXI!5e0!3m2!1sfr!2sma!4v1714080000000!5m2!1sfr!2sma"
   },
@@ -50,7 +50,7 @@ export const STADIUMS: Stadium[] = [
     name: "Stade de Fès",
     city: "Fès",
     capacity: 45000,
-    image: "https://images.unsplash.com/photo-1543326727-cf6c39e8f84c?q=80&w=1000&auto=format&fit=crop",
+    image: "/images/stadiums/stade_fes.png",
     description: "Ce complexe sportif, fief du Maghreb AS, est un monument de la ville spirituelle. Son architecture s'inspire de l'héritage arabo-andalou avec des touches modernes.",
     location: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3311.234567280951!2d-5.022313024505149!3d34.02580664219524!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zU3RhZGUgZGUgRsOocw!5e0!3m2!1sfr!2sma!4v1714080000000!5m2!1sfr!2sma"
   },
